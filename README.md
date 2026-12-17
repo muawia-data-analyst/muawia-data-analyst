@@ -38,4 +38,4 @@ I combine technical data skills with business analysis to build clean analytical
 
 ---
 
-*Open to Data Analyst, Business Analyst, and Operations Analyst opportunities.*
+*Open to Data Analyst, Reporting Analyst, Business Analyst, and Operations Analyst opportunities.*
